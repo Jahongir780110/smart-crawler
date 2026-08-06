@@ -1,0 +1,86 @@
+{
+  "crawler": {
+    "max_concurrent_domains": 10,
+    "batch_size": 1000,
+    "base_delay": 2,
+    "http_timeout": 15,
+    "http2_enabled": true,
+    "retry_batch_size": 100
+  },
+  "user_agents": [
+    "ResearchBot/1.0 (Master's Thesis Research; +mailto:jais00001@stud.uni-saarland.de)",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Linux; Android 7.0;) AppleWebKit/537.36 (KHTML, like Gecko) Mobile Safari/537.36 (compatible; PetalBot;+https://webmaster.petalsearch.com/site/petalbot)"
+  ],
+  "predefined_user_agents": {
+    "allowed": [
+      "Googlebot",
+      "Mediapartners-Google",
+      "Bingbot",
+      "Googlebot-Image",
+      "Yandex",
+      "FacebookExternalHit",
+      "Ia_Archiver",
+      "Slurp",
+      "Twitterbot",
+      "MSNBOT"
+    ],
+    "disallowed": [
+      "AdsBot-Google",
+      "PetalBot",
+      "Adsbot-Google-Mobile",
+      "AhrefsBot",
+      "DotBot",
+      "Mj12bot",
+      "Gptbot",
+      "SemrushBot",
+      "Amazonbot",
+      "CCBot"
+    ]
+  },
+  "special_paths": [
+    {
+      "name": "robots.txt",
+      "path": "/robots.txt"
+    },
+    {
+      "name": "ai.txt",
+      "path": "/ai.txt"
+    },
+    {
+      "name": "well-known_ai.txt",
+      "path": "/.well-known/ai.txt"
+    }
+  ],
+  "adaptive_delays": {
+    "429_multiplier": 10,
+    "403_multiplier": 5,
+    "430_multiplier": 0.5
+  },
+  "headers": {
+    "Pragma": "no-cache",
+    "Cache-Control": "no-cache",
+    "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"",
+    "sec-ch-ua-mobile": "?1",
+    "sec-ch-ua-platform": "\"Android\"",
+    "Upgrade-Insecure-Requests": "1",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "Sec-Fetch-Site": "none",
+    "Sec-Fetch-Mode": "navigate",
+    "Sec-Fetch-User": "?1",
+    "Sec-Fetch-Dest": "document",
+    "Accept-Language": "en,ru-RU;q=0.9,ru;q=0.8"
+  },
+  "paths": {
+    "domains_file": "domains.csv",
+    "logs_dir": "logs",
+    "state_dir": "state",
+    "output_dir": "output",
+    "log_file": "logs/crawler.log",
+    "completed_file": "state/completed.txt"
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s %(levelname)s %(message)s"
+  }
+}
